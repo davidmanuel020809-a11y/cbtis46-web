@@ -1,0 +1,24 @@
+PROYECTO FINAL IAWEB - CBTIS 46
+
+ARCHIVOS:
+- index.html
+- especialidades.html
+- actividades.html
+- contacto.html
+- styles.css
+- images/ (logo.png, especialidad_prog.png, video_poster.jpg y fotografías proporcionadas)
+- media/evento.mp4
+
+CÓMO ABRIR:
+1. Extrae cbtis46_web.zip.
+2. Abre la carpeta en Visual Studio Code.
+3. Abre index.html en el navegador.
+4. Si utilizas XAMPP, copia la carpeta cbtis46_web dentro de C:\xampp\htdocs\
+   y entra a http://localhost/cbtis46_web/
+
+NOTAS:
+- logo.png es un recorte de la fotografía del estandarte proporcionada.
+- especialidad_prog.png es una ilustración creada para el apartado de Programación.
+- evento.mp4 es un video de muestra generado como presentación de las tres fotografías proporcionadas.
+- La dirección exacta y las especialidades vigentes deben verificarse con el plantel.
+- El archivo de texto proporcionado contiene un enlace a un Reel de Facebook. No se descargó ni se incorporó ese video original.
