@@ -1,6 +1,5 @@
 :root{--verde:#087b50;--verde2:#0b5d40;--rojo:#a91e2c;--fondo:#f4f7f6;--texto:#24332e;--blanco:#fff}
 *{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--fondo);color:var(--texto);line-height:1.6}
-
 header {
     background: linear-gradient(115deg, var(--verde2), var(--verde));
     color: white;
@@ -12,7 +11,6 @@ header {
     text-align: center;
     gap: 12px;
 }
-
 header img {
     width: 130px;
     height: 100px;
@@ -21,19 +19,15 @@ header img {
     background: white;
     padding: 5px;
 }
-
 .brand {
     text-align: center;
 }
-
 .brand h1 {
     margin: 0;
 }
-
 .brand p {
     margin: 5px 0 0;
 }
-
 header img{width:112px;height:76px;object-fit:cover;border-radius:8px;border:2px solid #fff}
 .brand h1{font-size:1.35rem;margin:0}.brand p{margin:2px 0 0;font-size:.9rem}
 nav{background:#123b30;padding:12px 6%;display:flex;gap:10px;flex-wrap:wrap}
